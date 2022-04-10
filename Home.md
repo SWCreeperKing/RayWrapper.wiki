@@ -4,7 +4,7 @@ This wiki will include steps on how to install, and use RayWrapper
 
 # Installation
 
-the releases have been discontinued due to the release of the [Nuget](https://www.nuget.org/packages/RayWrapper/) package
+the github releases have been discontinued due to the release of the [Nuget](https://www.nuget.org/packages/RayWrapper/) package
 
 If you want to install RayWrapper you need to add it via Nuget
 
