@@ -16,3 +16,5 @@ here are some of those results:
 * [Microsoft Visual Studio Code](https://stackoverflow.com/a/47856617)
 
 alternately you can use [CLI](https://docs.microsoft.com/en-us/nuget/consume-packages/install-use-packages-nuget-cli)
+
+RayWrapper also requires [.Net6](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)
